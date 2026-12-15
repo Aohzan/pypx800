@@ -77,6 +77,10 @@ class IPX800:
                         return content
 
                 request_retries -= 1
+                # The IPX800 can return truncated replies in bursts: wait
+                # before the next attempt instead of failing them together.
+                if request_retries > 0:
+                    await asyncio.sleep(1)
 
             raise Ipx800RequestError("IPX800 API request error")
 
@@ -115,7 +119,8 @@ class IPX800:
                         return content
 
                 request_retries -= 1
-                await asyncio.sleep(1)
+                if request_retries > 0:
+                    await asyncio.sleep(1)
 
             raise Ipx800RequestError("IPX800 API request error")
 
