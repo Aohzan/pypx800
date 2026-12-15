@@ -2,6 +2,23 @@
 
 <!-- version list -->
 
+## v2.6.2 (2026-12-15)
+
+### Bug Fixes
+
+- Wait between the API retries ([#25](https://github.com/Aohzan/pypx800/pull/25),
+  [`c9189c0`](https://github.com/Aohzan/pypx800/commit/c9189c0c53ca2455ffc6f26838416bdd9aa8f62a))
+
+### Continuous Integration
+
+- Auto-merge dependabot minor and patch updates ([#21](https://github.com/Aohzan/pypx800/pull/21),
+  [`c19b69f`](https://github.com/Aohzan/pypx800/commit/c19b69f3d5eefbdea5e0d35699c4483907fbb1c0))
+
+- Merge Dependabot updates from the CI with RELEASE_TOKEN
+  ([#22](https://github.com/Aohzan/pypx800/pull/22),
+  [`f7a8e78`](https://github.com/Aohzan/pypx800/commit/f7a8e782154f6d155a91c6b3982f2a37b2a9dd1d))
+
+
 ## v2.6.1 (2026-10-27)
 
 ### Bug Fixes
