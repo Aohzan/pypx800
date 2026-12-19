@@ -52,6 +52,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: Aohzan/.github/.github/workflows/dependabot-merge.yaml@ae7bef8d171afeda0951efefff7f1f1737a5cb39 # v3
+    uses: Aohzan/.github/.github/workflows/dependabot-merge.yaml@79cbf033ad6cdeef3df773f4a63e14826360ccb0 # v3
     secrets:
       RELEASE_TOKEN: ${{ secrets.RELEASE_TOKEN }}
